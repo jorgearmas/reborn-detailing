@@ -6,10 +6,10 @@
 
 <script setup>
 useSeoMeta({
-  title: 'Reborn Detailing Studio — Fraijanes, Guatemala',
-  description: 'Studio de detailing profesional en Fraijanes, Guatemala. Corrección de pintura, protección vehicular, detailing interior y exterior.',
-  ogTitle: 'Reborn Detailing Studio',
-  ogDescription: 'Studio de detailing profesional en Fraijanes, Guatemala. Corrección de pintura, protección vehicular, detailing interior y exterior.',
+  title: 'Reborn Detailing Studio — Detailing en Fraijanes, CAES, Guatemala',
+  description: 'Detailing profesional en Fraijanes sobre la Carretera a El Salvador (CAES), Guatemala. Corrección de pintura, protección vehicular, detailing interior y exterior. El mejor car detailing en Guatemala.',
+  ogTitle: 'Reborn Detailing Studio — Detailing Guatemala',
+  ogDescription: 'Detailing profesional en Fraijanes, CAES, Guatemala. Corrección de pintura, protección vehicular y detailing interior y exterior.',
   ogImage: 'https://reborndt.com/rebornlogo.png',
   ogUrl: 'https://reborndt.com',
   ogType: 'website',
@@ -36,7 +36,14 @@ useHead({
           addressLocality: 'Fraijanes',
           addressRegion: 'Guatemala',
           addressCountry: 'GT',
+          streetAddress: 'Carretera a El Salvador (CAES)',
         },
+        areaServed: [
+          { '@type': 'City', name: 'Fraijanes' },
+          { '@type': 'City', name: 'Guatemala' },
+          { '@type': 'State', name: 'Carretera a El Salvador' },
+        ],
+        keywords: 'detailing guatemala, detailing fraijanes, detailing CAES, detailing carretera el salvador, car detailing guatemala, corrección de pintura guatemala, protección vehicular guatemala',
         openingHoursSpecification: [
           {
             '@type': 'OpeningHoursSpecification',

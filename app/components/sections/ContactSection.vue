@@ -3,7 +3,8 @@
     <div class="max-w-2xl mx-auto">
       <div class="text-center mb-16">
         <p class="text-[#cc2222] text-sm font-semibold tracking-[4px] uppercase mb-4">Escribinos</p>
-        <h2 class="text-4xl md:text-5xl font-bold text-white mb-8">Contacto</h2>
+        <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">Contacto</h2>
+        <p class="text-[#555] text-sm tracking-wide mb-8">Fraijanes, Carretera a El Salvador (CAES), Guatemala</p>
         <a
           href="https://wa.me/50259487589"
           target="_blank"
