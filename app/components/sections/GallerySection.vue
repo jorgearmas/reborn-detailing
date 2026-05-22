@@ -10,7 +10,7 @@
         <div v-for="(item, index) in portfolio" :key="index" class="rounded-lg overflow-hidden">
           <p class="text-white font-bold text-lg tracking-widest uppercase mb-3">{{ item.label }}</p>
           <div
-            class="relative h-96 select-none overflow-hidden rounded-lg cursor-col-resize touch-none"
+            class="relative h-96 select-none overflow-hidden rounded-lg cursor-col-resize touch-pan-y"
             @mousedown="startDrag($event, index)"
             @mousemove="onDrag($event, index)"
             @mouseup="stopDrag"
@@ -78,12 +78,18 @@ const stopDrag = () => {
   dragging.value = null
 }
 
+const touchStart = ref({ x: 0, y: 0 })
+
 const startDragTouch = (e, index) => {
   dragging.value = index
+  touchStart.value = { x: e.touches[0].clientX, y: e.touches[0].clientY }
 }
 
 const onDragTouch = (e, index) => {
   if (dragging.value !== index) return
+  const dx = Math.abs(e.touches[0].clientX - touchStart.value.x)
+  const dy = Math.abs(e.touches[0].clientY - touchStart.value.y)
+  if (dy > dx) return
   const rect = e.currentTarget.getBoundingClientRect()
   const x = Math.max(0, Math.min(e.touches[0].clientX - rect.left, rect.width))
   sliders.value[index] = (x / rect.width) * 100
