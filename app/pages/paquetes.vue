@@ -19,12 +19,10 @@
             class="border border-[#2a2a2a] rounded-lg overflow-hidden flex flex-col"
           >
             <!-- Preview PDF -->
-            <div class="relative w-full bg-[#1a1a1a]" style="height: 320px">
-              <iframe
-                :src="pkg.pdf + '#toolbar=0&navpanes=0&scrollbar=0'"
-                class="absolute inset-0 w-full h-full border-0 pointer-events-none"
-                loading="lazy"
-              ></iframe>
+            <div class="w-full overflow-hidden" style="height: 320px">
+              <ClientOnly>
+                <PdfPreview :src="pkg.pdf" />
+              </ClientOnly>
             </div>
 
             <!-- Footer de la card -->
