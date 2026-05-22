@@ -7,8 +7,11 @@
 
         <div class="text-center mb-16">
           <p class="text-[#cc2222] text-sm font-semibold tracking-[4px] uppercase mb-4">Nuestros precios</p>
-          <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">Precios</h1>
-          <p class="text-[#555] text-sm tracking-widest uppercase">Pasa el cursor sobre cada área del vehículo</p>
+          <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">Car Lab</h1>
+          <p class="text-[#555] text-sm tracking-widest uppercase">
+            <span class="hidden md:inline">Pasa el cursor sobre cada área del vehículo</span>
+            <span class="inline md:hidden">Presiona cada área del vehículo</span>
+          </p>
         </div>
 
         <!-- Contenedor imagen + hotspots -->
@@ -80,11 +83,16 @@
 
             <!-- ══ HOTSPOT ZONES ══ -->
 
+            <!-- Fondo para cerrar tooltip en móvil al tocar área vacía -->
+            <rect x="0" y="0" width="600" height="338" fill="transparent"
+              @touchstart.prevent="hovered = null"/>
+
             <!-- Carrocería (base) -->
             <path
               d="M 30,200 L 30,140 C 60,100 130,80 200,78 L 370,72 C 420,72 470,90 520,130 L 560,180 L 560,220 L 30,220 Z"
               fill="transparent" class="cursor-pointer"
               @mouseenter="hovered = 'carroceria'"
+              @touchstart.prevent.stop="hovered = 'carroceria'"
             />
 
             <!-- Vidrios (encima de carrocería) -->
@@ -92,22 +100,26 @@
               d="M 222,118 L 248,80 L 378,72 L 400,118 L 222,118 Z"
               fill="transparent" class="cursor-pointer"
               @mouseenter="hovered = 'vidrio'"
+              @touchstart.prevent.stop="hovered = 'vidrio'"
             />
 
-            <!-- Faro delantero -->
+            <!-- Faro delantero (hitbox ampliado) -->
             <path
-              d="M 38,188 L 44,152 L 88,150 L 90,174 L 62,186 Z"
+              d="M 26,202 L 32,136 L 112,134 L 115,186 L 55,204 Z"
               fill="transparent" class="cursor-pointer"
               @mouseenter="hovered = 'faros'"
+              @touchstart.prevent.stop="hovered = 'faros'"
             />
 
             <!-- Aro delantero -->
-            <circle cx="158" cy="266" r="64" fill="transparent" class="cursor-pointer"
-              @mouseenter="hovered = 'aro-front'"/>
+            <circle cx="158" cy="266" r="70" fill="transparent" class="cursor-pointer"
+              @mouseenter="hovered = 'aro-front'"
+              @touchstart.prevent.stop="hovered = 'aro-front'"/>
 
             <!-- Aro trasero -->
-            <circle cx="448" cy="266" r="64" fill="transparent" class="cursor-pointer"
-              @mouseenter="hovered = 'aro-rear'"/>
+            <circle cx="448" cy="266" r="70" fill="transparent" class="cursor-pointer"
+              @mouseenter="hovered = 'aro-rear'"
+              @touchstart.prevent.stop="hovered = 'aro-rear'"/>
 
           </svg>
         </div>

@@ -98,9 +98,10 @@ const handleSubmit = async () => {
   success.value = false
 
   try {
-    // EmailJS se configura aquí cuando tengas las credenciales
-    // await emailjs.send('SERVICE_ID', 'TEMPLATE_ID', form.value, 'PUBLIC_KEY')
-    await new Promise(resolve => setTimeout(resolve, 1000))
+    await $fetch('/api/contact', {
+      method: 'POST',
+      body: form.value,
+    })
     success.value = true
     form.value = { name: '', email: '', phone: '', message: '' }
   } catch (e) {

@@ -20,7 +20,7 @@
               <li><a href="#galeria" @click="menuOpen = false" class="block px-6 py-3 hover:text-[#cc2222] hover:bg-[#0d0d0d] transition-all duration-200">Galería</a></li>
               <li><a href="#nosotros" @click="menuOpen = false" class="block px-6 py-3 hover:text-[#cc2222] hover:bg-[#0d0d0d] transition-all duration-200">Nosotros</a></li>
               <li><a href="/paquetes" @click="menuOpen = false" class="block px-6 py-3 hover:text-[#cc2222] hover:bg-[#0d0d0d] transition-all duration-200">Paquetes</a></li>
-              <li><a href="/precios" @click="menuOpen = false" class="block px-6 py-3 hover:text-[#cc2222] hover:bg-[#0d0d0d] transition-all duration-200">Precios</a></li>
+              <li><a href="/precios" @click="menuOpen = false" :class="isCarLab ? 'bg-[#cc2222] text-white rounded-lg mx-2 px-4' : 'px-6 hover:text-[#cc2222] hover:bg-[#0d0d0d]'" class="block py-3 transition-all duration-200">Car Lab</a></li>
               <li><a href="#contacto" @click="menuOpen = false" class="block px-6 py-3 hover:text-[#cc2222] hover:bg-[#0d0d0d] transition-all duration-200">Contacto</a></li>
             </template>
           </ul>
@@ -42,6 +42,8 @@
 const props = defineProps({ minimal: { type: Boolean, default: false } })
 const menuOpen = ref(false)
 const scrolled = ref(false)
+const route = useRoute()
+const isCarLab = computed(() => route.path === '/precios')
 
 onMounted(() => {
   window.addEventListener('scroll', () => {
