@@ -4,6 +4,7 @@
       <div ref="header" class="text-center mb-16">
         <!-- <p class="text-[#cc2222] text-sm font-semibold tracking-[4px] uppercase mb-4">Nuestro trabajo</p> -->
         <h2 class="text-4xl md:text-5xl font-bold text-white">Portafolio</h2>
+        <p class="text-[#cc2222] mt-4 text-xl leading-relaxed">Cada trabajo, una transformación.</p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">

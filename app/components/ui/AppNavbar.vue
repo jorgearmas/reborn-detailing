@@ -16,12 +16,12 @@
           <ul v-if="menuOpen" class="absolute top-14 left-0 bg-[#1a1a1a] border border-[#2a2a2a] rounded-2xl py-3 w-48 text-xs font-semibold tracking-[2px] uppercase text-[#f0f0f0] shadow-xl">
             <li><a href="/" @click="menuOpen = false" class="block px-6 py-3 text-[#cc2222] hover:bg-[#0d0d0d] transition-all duration-200">Inicio</a></li>
             <template v-if="!minimal">
-              <li><a href="#servicios" @click="menuOpen = false" class="block px-6 py-3 hover:text-[#cc2222] hover:bg-[#0d0d0d] transition-all duration-200">Servicios</a></li>
-              <li><a href="#galeria" @click="menuOpen = false" class="block px-6 py-3 hover:text-[#cc2222] hover:bg-[#0d0d0d] transition-all duration-200">Galería</a></li>
-              <li><a href="#nosotros" @click="menuOpen = false" class="block px-6 py-3 hover:text-[#cc2222] hover:bg-[#0d0d0d] transition-all duration-200">Nosotros</a></li>
+              <li><a href="/#servicios" @click="menuOpen = false" class="block px-6 py-3 hover:text-[#cc2222] hover:bg-[#0d0d0d] transition-all duration-200">Servicios</a></li>
+              <li><a href="/#galeria" @click="menuOpen = false" class="block px-6 py-3 hover:text-[#cc2222] hover:bg-[#0d0d0d] transition-all duration-200">Galería</a></li>
+              <li><a href="/#nosotros" @click="menuOpen = false" class="block px-6 py-3 hover:text-[#cc2222] hover:bg-[#0d0d0d] transition-all duration-200">Nosotros</a></li>
               <li><a href="/paquetes" @click="menuOpen = false" class="block px-6 py-3 hover:text-[#cc2222] hover:bg-[#0d0d0d] transition-all duration-200">Paquetes</a></li>
               <li><a href="/precios" @click="menuOpen = false" :class="isCarLab ? 'bg-[#cc2222] text-white rounded-lg mx-2 px-4' : 'px-6 hover:text-[#cc2222] hover:bg-[#0d0d0d]'" class="block py-3 transition-all duration-200">Car Lab</a></li>
-              <li><a href="#contacto" @click="menuOpen = false" class="block px-6 py-3 hover:text-[#cc2222] hover:bg-[#0d0d0d] transition-all duration-200">Contacto</a></li>
+              <li><a href="/#contacto" @click="menuOpen = false" class="block px-6 py-3 hover:text-[#cc2222] hover:bg-[#0d0d0d] transition-all duration-200">Contacto</a></li>
             </template>
           </ul>
         </transition>
