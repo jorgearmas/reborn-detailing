@@ -1,5 +1,5 @@
 <template>
-  <section id="galeria" class="min-h-screen flex flex-col justify-center py-24 px-6 bg-[#0d0d0d]">
+  <section id="galeria" class="min-h-screen flex flex-col justify-center py-24 px-6">
     <div class="w-full max-w-6xl mx-auto">
       <div ref="header" class="text-center mb-16">
         <!-- <p class="text-[#cc2222] text-sm font-semibold tracking-[4px] uppercase mb-4">Nuestro trabajo</p> -->

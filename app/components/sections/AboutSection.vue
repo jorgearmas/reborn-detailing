@@ -1,5 +1,5 @@
 <template>
-  <section id="nosotros" class="min-h-screen flex flex-col justify-center py-24 px-6 bg-white">
+  <section id="nosotros" class="min-h-screen flex flex-col justify-center py-24 px-6">
     <div class="w-full max-w-6xl mx-auto">
 
       <div ref="text" class="text-center mb-16">

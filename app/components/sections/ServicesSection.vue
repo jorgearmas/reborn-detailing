@@ -1,5 +1,5 @@
 <template>
-  <section id="servicios" class="min-h-screen flex flex-col justify-center py-24 px-6 bg-white">
+  <section id="servicios" class="min-h-screen flex flex-col justify-center py-24 px-6">
     <div class="w-full max-w-6xl mx-auto">
       <div ref="header" class="text-center mb-16 opacity-0">
         <!-- <p class="text-[#cc2222] text-sm font-semibold tracking-[4px] uppercase mb-4">Lo que hacemos</p> -->

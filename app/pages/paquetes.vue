@@ -118,13 +118,21 @@ const diamond = `<svg width="48" height="48" viewBox="0 0 24 24" fill="none" str
   <path d="M18 3 L14.5 9 L12 22"/>
 </svg>`
 
+const sparkle = `<svg width="46" height="46" viewBox="0 0 24 24" fill="#cc2222">
+  <polygon points="12,1 14.5,9.5 23,12 14.5,14.5 12,23 9.5,14.5 1,12 9.5,9.5"/>
+</svg>`
+
+const droplet = `<svg width="44" height="44" viewBox="0 0 24 24" fill="#cc2222">
+  <path d="M12 2 C12 2 5 10.5 5 15 a7 7 0 0 0 14 0 C19 10.5 12 2 12 2 Z"/>
+</svg>`
+
 const packages = ref([
-  { name: 'Full Interior',          pdf: '/paquetes/Full_Interior.pdf',          icons: [seat] },
-  { name: 'Full Power',             pdf: '/paquetes/Full_Power.pdf',             icons: [car] },
-  { name: 'Premier Style',          pdf: '/paquetes/Premier_Style.pdf',          icons: [seat, car] },
-  { name: 'Reborn Detail Plata',    pdf: '/paquetes/Reborn_Detail_Plata.pdf',    icons: [star] },
-  { name: 'Reborn Detail Oro',      pdf: '/paquetes/Reborn_Detail_Oro.pdf',      icons: [star, star] },
-  { name: 'Reborn Detail Diamante', pdf: '/paquetes/Reborn_Detail_Diamante.pdf', icons: [diamond] },
+  { name: 'Interior Restore',       pdf: '/paquetes/INTERIOR%20RESTORE.pdf',     icons: [seat] },
+  { name: 'Signature Shine',        pdf: '/paquetes/SIGNATURE%20SHINE.pdf',      icons: [sparkle] },
+  { name: 'Ceramic Style',          pdf: '/paquetes/CERAMIC%20ELITE.pdf',        icons: [droplet] },
+  { name: 'Plata Shield',           pdf: '/paquetes/Reborn_Detail_Plata.pdf',    icons: [star] },
+  { name: 'Gold Reserve',           pdf: '/paquetes/Reborn_Detail_Oro.pdf',      icons: [star, star] },
+  { name: 'Diamond Edition',        pdf: '/paquetes/Reborn_Detail_Diamante.pdf', icons: [diamond] },
 ])
 
 const hoveredPkg = ref(null)

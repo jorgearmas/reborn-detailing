@@ -1,9 +1,9 @@
 <template>
-  <section id="contacto" class="min-h-screen flex flex-col justify-center py-24 px-6 bg-[#0d0d0d]">
+  <section id="contacto" class="min-h-screen flex flex-col justify-center py-24 px-6">
     <div class="w-full max-w-4xl mx-auto">
       <div class="text-center mb-16">
         <p class="text-[#cc2222] text-sm font-semibold tracking-[4px] uppercase mb-4">Escribinos</p>
-        <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">Contacto</h2>
+        <h2 class="text-4xl md:text-5xl font-bold text-[#0d0d0d] mb-4">Contacto</h2>
         <p class="text-[#555] text-sm tracking-wide mb-8">Fraijanes, Carretera a El Salvador (CAES), Guatemala</p>
         <a
           href="https://wa.me/50259487589"
@@ -18,14 +18,14 @@
         </a>
       </div>
 
-      <form @submit.prevent="handleSubmit" class="flex flex-col gap-6">
+      <form @submit.prevent="handleSubmit" class="flex flex-col gap-6 bg-white rounded-2xl shadow-[0_35px_80px_-15px_rgba(0,0,0,0.45)] p-8 md:p-10">
         <div>
           <label class="text-[#888888] text-sm mb-2 block">Nombre</label>
           <input
             v-model="form.name"
             type="text"
             placeholder="Tu nombre"
-            class="w-full bg-[#1a1a1a] border border-[#2a2a2a] rounded px-4 py-3 text-white placeholder-[#555] focus:outline-none focus:border-[#cc2222] transition-colors"
+            class="w-full bg-[#f5f5f5] border border-[#e0e0e0] rounded-lg px-4 py-3 text-[#0d0d0d] placeholder-[#999999] focus:outline-none focus:border-[#cc2222] focus:ring-2 focus:ring-[#cc2222]/20 focus:bg-white transition-all"
           />
           <span v-if="errors.name" class="text-[#cc2222] text-xs mt-1 block">{{ errors.name }}</span>
         </div>
@@ -36,7 +36,7 @@
             v-model="form.email"
             type="email"
             placeholder="tu@correo.com"
-            class="w-full bg-[#1a1a1a] border border-[#2a2a2a] rounded px-4 py-3 text-white placeholder-[#555] focus:outline-none focus:border-[#cc2222] transition-colors"
+            class="w-full bg-[#f5f5f5] border border-[#e0e0e0] rounded-lg px-4 py-3 text-[#0d0d0d] placeholder-[#999999] focus:outline-none focus:border-[#cc2222] focus:ring-2 focus:ring-[#cc2222]/20 focus:bg-white transition-all"
           />
           <span v-if="errors.email" class="text-[#cc2222] text-xs mt-1 block">{{ errors.email }}</span>
         </div>
@@ -47,7 +47,7 @@
             v-model="form.phone"
             type="tel"
             placeholder="Tu número"
-            class="w-full bg-[#1a1a1a] border border-[#2a2a2a] rounded px-4 py-3 text-white placeholder-[#555] focus:outline-none focus:border-[#cc2222] transition-colors"
+            class="w-full bg-[#f5f5f5] border border-[#e0e0e0] rounded-lg px-4 py-3 text-[#0d0d0d] placeholder-[#999999] focus:outline-none focus:border-[#cc2222] focus:ring-2 focus:ring-[#cc2222]/20 focus:bg-white transition-all"
           />
         </div>
 
@@ -57,7 +57,7 @@
             v-model="form.message"
             rows="5"
             placeholder="¿En qué podemos ayudarte?"
-            class="w-full bg-[#1a1a1a] border border-[#2a2a2a] rounded px-4 py-3 text-white placeholder-[#555] focus:outline-none focus:border-[#cc2222] transition-colors resize-none"
+            class="w-full bg-[#f5f5f5] border border-[#e0e0e0] rounded-lg px-4 py-3 text-[#0d0d0d] placeholder-[#999999] focus:outline-none focus:border-[#cc2222] focus:ring-2 focus:ring-[#cc2222]/20 focus:bg-white transition-all resize-none"
           ></textarea>
           <span v-if="errors.message" class="text-[#cc2222] text-xs mt-1 block">{{ errors.message }}</span>
         </div>
