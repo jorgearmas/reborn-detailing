@@ -5,7 +5,7 @@ export default <RouterConfig> {
     if (to.hash) {
       return new Promise(resolve => {
         setTimeout(() => {
-          resolve({ el: to.hash, behavior: 'smooth', top: 80 })
+          resolve({ el: to.hash, behavior: 'smooth', top: 0 })
         }, 350)
       })
     }

@@ -6,6 +6,7 @@
       <ServicesSection />
       <GallerySection />
       <AboutSection />
+      <CarLabSection />
       <ContactSection />
     </main>
     <AppFooter />
@@ -19,6 +20,7 @@ import HeroSection from '../components/sections/HeroSection.vue'
 import ServicesSection from '../components/sections/ServicesSection.vue'
 import GallerySection from '../components/sections/GallerySection.vue'
 import AboutSection from '../components/sections/AboutSection.vue'
+import CarLabSection from '../components/sections/CarLabSection.vue'
 import ContactSection from '../components/sections/ContactSection.vue'
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
@@ -39,7 +41,8 @@ onMounted(() => {
     { id: '#servicios', color: '#0d0d0d' },
     { id: '#galeria',   color: '#f5f5f5' },
     { id: '#nosotros',  color: '#0d0d0d' },
-    { id: '#contacto',  color: '#f5f5f5' },
+    { id: '#carlab',    color: '#f5f5f5' },
+    { id: '#contacto',  color: '#0d0d0d' },
   ]
 
   pairs.forEach(({ id, color }) => {

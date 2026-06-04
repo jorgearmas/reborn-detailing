@@ -1,6 +1,6 @@
 <template>
-  <section id="nosotros" class="py-24 px-6 bg-white">
-    <div class="max-w-6xl mx-auto">
+  <section id="nosotros" class="min-h-screen flex flex-col justify-center py-24 px-6 bg-white">
+    <div class="w-full max-w-6xl mx-auto">
 
       <div ref="text" class="text-center mb-16">
         <!-- <p class="text-[#cc2222] text-sm font-semibold tracking-[4px] uppercase mb-4">Quiénes somos</p> -->
