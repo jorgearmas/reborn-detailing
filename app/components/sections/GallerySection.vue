@@ -54,10 +54,10 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 gsap.registerPlugin(ScrollTrigger)
 
 const portfolio = [
-  { label: 'VW', before: '/gallery/vw_good.jpg', after: '/gallery/vw_bad.jpg' },
-  { label: 'Mercedes', before: '/gallery/mercedes_dirty.jpg', after: '/gallery/mercedes_clean.jpg' },
-  { label: 'LC', before: '/gallery/lc_dirty.jpg', after: '/gallery/lc_clean.jpg' },
-  { label: 'BMW', before: '/gallery/BMW_good.jpg', after: '/gallery/BMW_bad.jpg' },
+  { label: 'VW', before: '/gallery/vw_good.png', after: '/gallery/vw_bad.png' },
+  { label: 'Mercedes', before: '/gallery/mercedes_dirty.png', after: '/gallery/mercedes_clean.png' },
+  { label: 'LC', before: '/gallery/lc_dirty.png', after: '/gallery/lc_clean.png' },
+  { label: 'Ferrari', before: '/gallery/Ferrari_good.png', after: '/gallery/Ferrari_bad.png' },
 ]
 
 const sliders = ref([50, 50, 50, 50])
