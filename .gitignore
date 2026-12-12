@@ -28,3 +28,8 @@ logs
 public/*.mp4
 public/*.MP4
 public/*.MOV
+
+# Material fuente (no se publica)
+/*.pdf
+/favicon_reborn.png
+*:Zone.Identifier
